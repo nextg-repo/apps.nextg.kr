@@ -22,6 +22,7 @@
   --fg-accent-button: #E0DAC9;
   --border-accent-button: light-dark(#52634F, #B6C6AF);
   --bg-switch-thumb: light-dark(#52634F, #E0DAC9);
+  --bg-store-badge: #000;
 
   /* 강조 텍스트와 로고 */
   --fg-accent: light-dark(#52634F, #B6C6AF);

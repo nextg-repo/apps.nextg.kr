@@ -41,6 +41,14 @@ const features = [
             <p class="eyebrow"><span class="dot" aria-hidden="true"></span> 안마사와 안마사업장을 위한 일지</p>
             <h1 id="hero-title">오늘의 수고를,<br />간단한 <span>기록으로.</span></h1>
             <p class="hero-description">오늘 안마를 얼마나 했는지 입력하세요.<br />건수부터 시간, 예상 금액까지<br class="mobile-break" /> 업무일지가 알아서 계산해 드려요.</p>
+            <div class="store-links" role="group" aria-label="앱 다운로드">
+              <a class="store-link app-store-link" href="https://apps.apple.com/kr/app/id6838185804">
+                <img src="/images/store-badges/app-store-ko.svg" width="129.70071" height="40" alt="iPhone·iPad용 App Store에서 다운로드" />
+              </a>
+              <a class="store-link google-play-link" href="https://play.google.com/store/apps/details?id=com.nextg_kr.appforme.anma_journal">
+                <img src="/images/store-badges/google-play-ko.png" width="646" height="250" alt="Android용 Google Play에서 다운로드" />
+              </a>
+            </div>
             <a class="primary-link" href="#screens">앱 화면 살펴보기 <span aria-hidden="true">↗</span></a>
             <div class="hero-note"><span aria-hidden="true">✓</span> 기록은 간단하게. 하루의 마무리는 가볍게.</div>
           </div>
@@ -112,6 +120,14 @@ const features = [
   h1 { font-size: clamp(42px, 4.5vw, 64px); line-height: 1.23; letter-spacing: -.055em; font-weight: 750; margin-top: 25px !important; word-break: keep-all; }
   h1 span { color: var(--fg-accent); }
   .hero-description { margin-top: 25px !important; font-size: 18px; line-height: 1.9; color: var(--fg-light); word-break: keep-all; }
+  .store-links { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 16px; margin-top: 35px; }
+  .store-link { display: inline-flex; align-items: center; justify-content: center; height: 48px; background: var(--bg-store-badge); border-radius: 7px; }
+  .store-link img { display: block; width: auto; flex-shrink: 0; }
+  .app-store-link img { height: 48px; }
+  /* Google artwork includes transparent top/bottom margins: 192 of 250px is the badge. */
+  .google-play-link img { height: 62.5px; }
+  .store-link:focus-visible { outline: 3px solid var(--border-focus); outline-offset: 3px; }
+  .store-links + .primary-link { margin-top: 16px; }
   .primary-link { display: inline-flex; margin-top: 35px; padding: 17px 23px; align-items: center; gap: 42px; background: var(--bg-accent-button); color: var(--fg-accent-button); border-radius: 7px; font-size: 15px; font-weight: 600; transition: background .2s; }
   .primary-link:hover { background: color-mix(in srgb, var(--bg-accent-button) 85%, var(--fg-heavy)); }
   .hero-note { margin-top: 18px; font-size: 12px; color: var(--fg-lighter); } .hero-note span { margin-right: 5px; }
@@ -175,6 +191,7 @@ const features = [
     .site-header { padding: 18px 22px; } .brand { font-size: 15px; } .brand img { width: 34px; height: 34px; } nav { gap: 16px; font-size: 12px; } nav .all-apps { display: none; }
     .hero { grid-template-columns: 1fr; padding: 48px 24px 38px; gap: 38px; } .hero-copy { text-align: center; } .hero .eyebrow { justify-content: center; font-size: 12px; } h1 { font-size: clamp(36px, 9vw, 52px); margin-top: 22px !important; }
     .hero-description { font-size: 16px; margin-top: 20px !important; } .mobile-break { display: initial; } .primary-link { margin-top: 26px; } .hero-note { font-size: 11px; }
+    .store-links { justify-content: center; }
     .hero-visual { width: 100%; max-width: 430px; margin: auto; } .hero-visual img { border-radius: 90px 90px 10px 10px; }
     .summary { margin-inline: 24px; grid-template-columns: repeat(3, 1fr); gap: 25px 10px; padding-block: 25px; } .summary p { grid-column: 1 / -1; text-align: center; } .summary p br { display: none; } .summary p strong { margin-left: 5px; } .summary div { text-align: center; padding-left: 0; } .summary div:nth-child(2) { border-left: none; } .summary div span { font-size: 10px; } .summary div strong { font-size: 17px; }
     .section-wrap { padding: 65px 24px; } h2 { font-size: 30px; } .section-intro > p:last-child { font-size: 14px; } .eyebrow { font-size: 10px; }
